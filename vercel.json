@@ -32,9 +32,10 @@
     }
   ],
   "redirects": [
-    { "source": "/pricing", "destination": "https://beta.dtailhq.com/pricing", "permanent": false },
-    { "source": "/help", "destination": "https://beta.dtailhq.com/help", "permanent": false },
-    { "source": "/changelog", "destination": "https://beta.dtailhq.com/changelog", "permanent": false },
+    { "source": "/features", "destination": "/#product", "permanent": false },
+    { "source": "/beta", "destination": "/#product", "permanent": false },
+    { "source": "/whats-included", "destination": "/#product", "permanent": false },
+    { "source": "/docs", "destination": "/help", "permanent": false },
     { "source": "/login", "destination": "https://beta.dtailhq.com/login", "permanent": false },
     { "source": "/register", "destination": "https://beta.dtailhq.com/register", "permanent": false }
   ]
