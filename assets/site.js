@@ -43,6 +43,10 @@
   window.addEventListener("scroll", onScroll, { passive: true });
 
   var reveals = document.querySelectorAll(".reveal");
+  reveals.forEach(function (element) {
+    element.classList.add("reveal-armed");
+  });
+
   if ("IntersectionObserver" in window && reveals.length) {
     var observer = new IntersectionObserver(
       function (entries) {
