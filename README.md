@@ -3,14 +3,18 @@
 Public Dtail website for `dtailhq.com`, deployed from the `main` branch on
 Vercel.
 
-- Root page: `index.html`
-- Styles: `assets/styles.css`
+- Home: `index.html`
+- Pricing: `pricing.html` → `/pricing`
+- Help center: `help.html` → `/help`
+- Changelog: `changelog.html` → `/changelog`
+- Privacy: `privacy.html` → `/privacy`
+- Terms: `terms.html` → `/terms`
+- Styles: `assets/styles.css`, `assets/pages.css`
 - Interactions: `assets/site.js`
 - Product app: `https://beta.dtailhq.com`
-- Home sections: product, storefront, solutions, pricing and FAQ.
-- Pricing, help and changelog live on the app domain and are redirected from
-  this site by `vercel.json`.
-- No build step; Vercel serves the repository root as a static site.
+
+The app is only the authenticated workspace. All public marketing, help,
+documentation and legal pages live here on `dtailhq.com`.
 
 Vercel project settings:
 
@@ -21,3 +25,4 @@ Vercel project settings:
 
 Only Dtail marketing belongs here. Product code lives in
 `DeeCreates/dtail-beta`.
+
