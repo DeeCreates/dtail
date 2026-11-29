@@ -397,3 +397,19 @@
     grid-template-columns: 1fr;
   }
 }
+
+.code-block {
+  margin: 12px 0 0;
+  padding: 14px;
+  overflow-x: auto;
+  border: 1px solid var(--ink);
+  background: var(--dark);
+  color: var(--cream);
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.code-block .comment {
+  color: #8f8676;
+}
