@@ -1,0 +1,35 @@
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[redirects]]
+  from = "/pricing"
+  to = "https://beta.dtailhq.com/pricing"
+  status = 302
+
+[[redirects]]
+  from = "/help"
+  to = "https://beta.dtailhq.com/help"
+  status = 302
+
+[[redirects]]
+  from = "/changelog"
+  to = "https://beta.dtailhq.com/changelog"
+  status = 302
+
+[[redirects]]
+  from = "/login"
+  to = "https://beta.dtailhq.com/login"
+  status = 302
+
+[[redirects]]
+  from = "/register"
+  to = "https://beta.dtailhq.com/register"
+  status = 302
