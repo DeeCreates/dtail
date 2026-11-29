@@ -6,4 +6,7 @@
   <url><loc>https://dtailhq.com/changelog</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://dtailhq.com/privacy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://dtailhq.com/terms</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://dtailhq.com/trust</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://dtailhq.com/dpa</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://dtailhq.com/status</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
 </urlset>

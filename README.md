@@ -9,6 +9,9 @@ Vercel.
 - Changelog: `changelog.html` → `/changelog`
 - Privacy: `privacy.html` → `/privacy`
 - Terms: `terms.html` → `/terms`
+- Trust center: `trust.html` → `/trust`
+- DPA: `dpa.html` → `/dpa`
+- Status: `status.html` → `/status`
 - Styles: `assets/styles.css`, `assets/pages.css`
 - Interactions: `assets/site.js`
 - Product app: `https://beta.dtailhq.com`
