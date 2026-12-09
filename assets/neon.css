@@ -194,7 +194,7 @@ body::before {
   border-radius: 0;
   box-shadow: none;
   pointer-events: none;
-  opacity: 0.2;
+  opacity: 0.18;
   background-size: cover;
   background-position: center;
   filter: grayscale(1) contrast(1.08);
@@ -208,7 +208,7 @@ body::before {
 .hero::after {
   right: 0;
   background-image: url("media/hero-counter.jpg");
-  opacity: 0.16;
+  opacity: 0.28;
   -webkit-mask-image: linear-gradient(270deg, #000 0%, transparent 94%);
   mask-image: linear-gradient(270deg, #000 0%, transparent 94%);
 }
