@@ -568,13 +568,19 @@ body::before {
   line-height: 1.04;
   letter-spacing: -0.05em;
 }
+.store-section .kicker {
+  color: #3b2e08;
+}
+.store-section .kicker::before {
+  background: #080807;
+}
 .store-grid .lead {
-  color: #43330a;
+  color: #2b2107;
   font-size: 16px;
   line-height: 1.7;
 }
 .store-list li {
-  color: #312506;
+  color: #1e1604;
   font-size: 14px;
   line-height: 1.6;
 }
@@ -785,8 +791,14 @@ body::before {
   line-height: 1.03;
   letter-spacing: -0.05em;
 }
-.final-cta p {
+.final-cta .kicker {
   color: #43330a;
+}
+.final-cta .kicker::before {
+  background: #080807;
+}
+.final-cta p {
+  color: #2b2107;
   font-size: 14px;
 }
 .final-cta .btn-dark {
