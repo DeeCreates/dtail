@@ -42,33 +42,8 @@
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });
 
-  var reveals = document.querySelectorAll(".reveal");
-  reveals.forEach(function (element) {
-    element.classList.add("reveal-armed");
-  });
-
-  if ("IntersectionObserver" in window && reveals.length) {
-    var observer = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { rootMargin: "0px 0px -8% 0px", threshold: 0.08 }
-    );
-
-    reveals.forEach(function (element) {
-      observer.observe(element);
-    });
-  } else {
-    reveals.forEach(function (element) {
-      element.classList.add("visible");
-    });
-  }
-
+  // Content is visible immediately. Motion is limited to the sticky nav and
+  // the product ticker; no scroll-gated opacity.
   document.querySelectorAll('a[href^="#"]').forEach(function (link) {
     link.addEventListener("click", function (event) {
       var targetId = link.getAttribute("href");
