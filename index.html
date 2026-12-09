@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/styles.css?v=20261129-4">
+  <link rel="stylesheet" href="assets/styles.css?v=20261209-1">
   <script src="https://unpkg.com/lucide@latest"></script>
   <script type="application/ld+json">
   {
@@ -39,11 +39,11 @@
   <a class="skip-link" href="#main">Skip to content</a>
 
   <div class="announce">
-    <strong>New:</strong> POS discounts, purchase approvals and stock takes are live.
+    <strong>New:</strong> Every trial now includes every Dtail module. Explore the whole product for 14 days.
     <a href="/changelog">Read the changelog</a>
   </div>
 
-  <header class="nav">
+  <header class="nav" id="nav">
     <div class="container nav-inner">
       <a class="brand" href="/" aria-label="Dtail home">
         <svg viewBox="0 0 230 65" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -92,12 +92,12 @@
         <div class="hero-copy">
           <span class="kicker">Built for growing businesses</span>
           <h1>Your whole business. <span>One clear picture.</span></h1>
-          <p class="hero-sub">Sales, stock, invoices, purchasing, your online store and customer conversations — connected so every sale updates everything.</p>
+          <p class="hero-sub">Sales, stock, invoices, purchasing, your online store and customer conversations — connected so one sale updates the whole business.</p>
           <div class="hero-actions">
             <a class="btn btn-dark" href="https://beta.dtailhq.com/register">Start free trial</a>
             <a class="btn btn-outline" href="#pricing">See pricing</a>
           </div>
-          <p class="hero-note"><strong>14 days free</strong> · no card · GHS pricing</p>
+          <p class="hero-note"><strong>14 days free</strong> · every module unlocked · no card · GHS pricing</p>
         </div>
 
         <div class="stage reveal" aria-label="Dtail dashboard preview">
@@ -111,7 +111,7 @@
             <div class="console-body">
               <div class="console-title">
                 <h3>Today at a glance</h3>
-                <span>29.11.2026</span>
+                <span>Today · 09:42</span>
               </div>
               <div class="metrics">
                 <div class="metric">
@@ -323,7 +323,7 @@
             <ul>
               <li><i data-lucide="check" aria-hidden="true"></i> Point of sale and shifts</li>
               <li><i data-lucide="check" aria-hidden="true"></i> Products, variants and inventory</li>
-              <li><i data-lucide="check" aria-hidden="true"></i> Customers, orders and invoices</li>
+              <li><i data-lucide="check" aria-hidden="true"></i> Customers, orders, invoices and estimates</li>
               <li><i data-lucide="check" aria-hidden="true"></i> Core reports</li>
               <li><i data-lucide="check" aria-hidden="true"></i> 2 branches and 5 staff</li>
             </ul>
@@ -333,7 +333,7 @@
           <article class="price featured reveal">
             <div class="price-top"><h3>Growth</h3><span class="price-badge">Most popular</span></div>
             <div class="price-amount">GHS 349<span>/month</span></div>
-            <p>For growing shops that invoice, book and sell online.</p>
+            <p>For growing shops that buy, invoice, book and sell online.</p>
             <ul>
               <li><i data-lucide="check" aria-hidden="true"></i> Everything in Starter</li>
               <li><i data-lucide="check" aria-hidden="true"></i> Purchasing and supplier bills</li>
@@ -348,7 +348,7 @@
           <article class="price reveal">
             <div class="price-top"><h3>Scale</h3></div>
             <div class="price-amount">GHS 799<span>/month</span></div>
-            <p>For multi-branch operations that need automation.</p>
+            <p>For multi-branch operations that need automation and control.</p>
             <ul>
               <li><i data-lucide="check" aria-hidden="true"></i> Everything in Growth</li>
               <li><i data-lucide="check" aria-hidden="true"></i> Automations and scheduled jobs</li>
@@ -374,7 +374,7 @@
         <div class="faq reveal">
           <details>
             <summary>Do I need a card to start the trial?</summary>
-            <p>No. Every new business gets 14 days free. Explore the core workflows and choose a paid plan only when you are ready.</p>
+            <p>No. Every new business gets 14 days free. Explore every module and choose a paid plan only when you are ready.</p>
           </details>
           <details>
             <summary>Can I use Dtail for both my shop and an online store?</summary>
@@ -382,11 +382,11 @@
           </details>
           <details>
             <summary>Does Dtail hold my customers' payments?</summary>
-            <p>No. Storefront payments go directly to your own Paystack, Flutterwave or Stripe account. Dtail records the order status and reference; it does not custody funds.</p>
+            <p>No. Payments go directly to your Paystack, Flutterwave or Stripe account. Dtail stores a provider token for subscription renewal, never card details, and never holds customer funds.</p>
           </details>
           <details>
             <summary>Can I import my existing products and customers?</summary>
-            <p>Guided CSV import is on the roadmap. For now, contact support and we will help you get your catalogue and customer list in.</p>
+            <p>Yes. Import products, customers, suppliers, opening stock, invoices and orders from CSV inside the workspace. Guided templates and column mapping are included.</p>
           </details>
           <details>
             <summary>How many staff can I add?</summary>
@@ -394,7 +394,7 @@
           </details>
           <details>
             <summary>What happens if my internet goes down?</summary>
-            <p>POS offline mode is on the roadmap. Today the register needs a connection; the workspace shows a clear failure state rather than silently losing a sale.</p>
+            <p>Cash and card sales can be queued offline and sync when the connection returns. Credit, deposits, room charges and order fulfilment still need a live connection so balances and stock stay accurate.</p>
           </details>
           <details>
             <summary>Can I use Dtail on a phone?</summary>
@@ -472,6 +472,6 @@
     </div>
   </footer>
 
-  <script src="assets/site.js?v=20261129-4" defer></script>
+  <script src="assets/site.js?v=20261209-1" defer></script>
 </body>
 </html>
