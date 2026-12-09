@@ -1154,3 +1154,14 @@ body::before {
 .trial-banner span {
   color: #43330a;
 }
+
+
+/* Content must never depend on JavaScript or scroll position to become
+   visible. Keep the class for compatibility, but render it at full opacity. */
+.reveal,
+.reveal.reveal-armed,
+.reveal.reveal-armed.visible {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
