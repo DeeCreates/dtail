@@ -1022,6 +1022,10 @@ body::before {
   .hero h1 {
     font-size: clamp(38px, 10vw, 54px);
   }
+  .hero-note {
+    font-size: 8.5px;
+    letter-spacing: 0.025em;
+  }
   .hero-actions {
     flex-direction: column;
   }
