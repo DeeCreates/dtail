@@ -561,27 +561,30 @@ body::before {
   gap: 64px;
 }
 .store-grid h2 {
-  color: #080807;
+  color: #000000;
   font-family: "Inter", sans-serif;
   font-size: clamp(32px, 3.6vw, 48px);
-  font-weight: 500;
+  font-weight: 600;
   line-height: 1.04;
   letter-spacing: -0.05em;
 }
 .store-section .kicker {
-  color: #3b2e08;
+  color: #2b2107;
+  font-weight: 600;
 }
 .store-section .kicker::before {
   background: #080807;
 }
 .store-grid .lead {
-  color: #2b2107;
+  color: #151006;
   font-size: 16px;
+  font-weight: 450;
   line-height: 1.7;
 }
 .store-list li {
-  color: #1e1604;
+  color: #151006;
   font-size: 14px;
+  font-weight: 450;
   line-height: 1.6;
 }
 .store-list svg {
@@ -1014,7 +1017,7 @@ body::before {
   }
   .hero::before,
   .hero::after {
-    opacity: 0.1;
+    display: none;
   }
   .hero h1 {
     font-size: clamp(38px, 10vw, 54px);
