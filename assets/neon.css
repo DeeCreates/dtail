@@ -1168,3 +1168,45 @@ body::before {
   transform: none !important;
   transition: none !important;
 }
+
+
+/* The storefront preview is a light surface inside the amber band. */
+.phone-screen {
+  color: #17140f;
+}
+.phone-top {
+  color: #17140f;
+}
+.phone-top span {
+  color: #1d7a4c;
+}
+.store-banner {
+  background:
+    radial-gradient(circle at 80% 10%, rgba(245, 196, 0, 0.95), transparent 46%),
+    #17140f;
+  color: #f4f1e8;
+}
+.product {
+  border-color: rgba(23, 20, 15, 0.12);
+  color: #6d6557;
+}
+.product i {
+  background: linear-gradient(135deg, #f5c400, #d8c9a8);
+}
+.product strong {
+  color: #17140f;
+}
+.cart {
+  border-color: rgba(23, 20, 15, 0.2);
+  background: #f4f1e8;
+}
+.cart-line {
+  color: #6d6557;
+}
+.cart-line.total {
+  color: #17140f;
+}
+.pay {
+  background: #17140f;
+  color: #f5c400;
+}
