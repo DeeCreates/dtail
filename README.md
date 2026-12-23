@@ -6,6 +6,7 @@ Vercel.
 - Home: `index.html`
 - Pricing: `pricing.html` → `/pricing`
 - Help center: `help.html` → `/help`
+- User manual: `manual.html` → `/manual` (PDF at `assets/downloads/dtail-user-manual-v1.pdf`)
 - Changelog: `changelog.html` → `/changelog`
 - Privacy: `privacy.html` → `/privacy`
 - Terms: `terms.html` → `/terms`
