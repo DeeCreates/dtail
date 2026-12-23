@@ -3,15 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dtail — Your whole business, one clear picture</title>
-  <meta name="description" content="Dtail connects point of sale, inventory, invoicing, purchasing, online storefront and customer communication for growing businesses. Start with a 14-day free trial, no card required.">
+  <title>Dtail — POS, inventory and invoicing software for Ghana</title>
+  <meta name="description" content="Dtail connects point of sale, inventory, invoicing, purchasing and an online storefront for businesses in Ghana. Start a 14-day free trial, no card required.">
   <link rel="canonical" href="https://dtailhq.com/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <meta property="og:title" content="Dtail — Your whole business, one clear picture">
+  <meta property="og:title" content="Dtail — POS, inventory and invoicing software for Ghana">
   <meta property="og:description" content="Sales, stock, invoices and your online store in one operating system. 14-day free trial, no card required.">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dtail">
   <meta property="og:image" content="https://dtailhq.com/assets/media/hero-counter.jpg">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dtail — POS, inventory and invoicing software for Ghana">
+  <meta name="twitter:description" content="Point of sale, inventory, invoicing, purchasing and storefront software for Ghanaian businesses.">
   <meta name="twitter:image" content="https://dtailhq.com/assets/media/hero-counter.jpg">
   <meta property="og:url" content="https://dtailhq.com/">
   <meta name="theme-color" content="#080807">
@@ -20,6 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css?v=20261209-1">
+  <link rel="stylesheet" href="assets/pages.css?v=20261209-1">
   <link rel="preload" as="image" href="assets/media/hero-glass.jpg">
   <link rel="preload" as="image" href="assets/media/hero-counter.jpg">
   <link rel="stylesheet" href="assets/neon.css?v=20261209-9">
@@ -32,11 +36,60 @@
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web",
     "url": "https://dtailhq.com",
-    "description": "Point of sale, inventory, invoicing, purchasing, online storefront and customer communication for growing businesses.",
+    "image": "https://dtailhq.com/assets/media/hero-counter.jpg",
+    "description": "Point of sale, inventory, invoicing, purchasing, online storefront and customer communication for growing businesses in Ghana.",
+    "brand": { "@type": "Brand", "name": "Dtail" },
+    "publisher": { "@id": "https://dtailhq.com/#organization" },
+    "featureList": [
+      "Point of sale and shifts",
+      "Inventory and stock counts",
+      "Invoicing and payments",
+      "Purchasing and supplier bills",
+      "Reports and exports",
+      "Online storefront"
+    ],
     "offers": [
-      { "@type": "Offer", "name": "Starter", "price": "199", "priceCurrency": "GHS" },
-      { "@type": "Offer", "name": "Growth", "price": "349", "priceCurrency": "GHS" },
-      { "@type": "Offer", "name": "Scale", "price": "799", "priceCurrency": "GHS" }
+      { "@type": "Offer", "name": "Starter", "price": "199", "priceCurrency": "GHS", "url": "https://dtailhq.com/pricing", "availability": "https://schema.org/InStock" },
+      { "@type": "Offer", "name": "Growth", "price": "349", "priceCurrency": "GHS", "url": "https://dtailhq.com/pricing", "availability": "https://schema.org/InStock" },
+      { "@type": "Offer", "name": "Scale", "price": "799", "priceCurrency": "GHS", "url": "https://dtailhq.com/pricing", "availability": "https://schema.org/InStock" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dtailhq.com/#organization",
+        "name": "Dtail",
+        "url": "https://dtailhq.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dtailhq.com/assets/media/logo-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "description": "Business management software for shops and growing businesses in Ghana.",
+        "slogan": "Your whole business, one clear picture.",
+        "email": "sales@dtailhq.com",
+        "areaServed": "Ghana",
+        "parentOrganization": { "@type": "Organization", "name": "Milibed Labs" },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "email": "sales@dtailhq.com",
+          "availableLanguage": "English"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dtailhq.com/#website",
+        "url": "https://dtailhq.com/",
+        "name": "Dtail",
+        "inLanguage": "en-GH",
+        "publisher": { "@id": "https://dtailhq.com/#organization" }
+      }
     ]
   }
   </script>
@@ -69,6 +122,7 @@
         <a class="nav-link" href="#pricing">Pricing</a>
         <a class="nav-link" href="/help">Help</a>
         <a class="nav-link" href="/manual">Manual</a>
+        <a class="nav-link" href="/guides">Guides</a>
         <a class="nav-link" href="#faq">FAQ</a>
       </nav>
 
@@ -87,7 +141,7 @@
     <a href="#storefront">Storefront</a>
     <a href="#solutions">Solutions</a>
     <a href="#pricing">Pricing</a>
-    <a href="/help">Help</a><a href="/manual">Manual</a>
+    <a href="/help">Help</a><a href="/manual">Manual</a><a href="/guides">Guides</a>
     <a href="#faq">FAQ</a>
     <a href="https://beta.dtailhq.com/login">Log in</a>
     <a class="btn btn-amber" href="https://beta.dtailhq.com/register">Start free trial</a>
@@ -415,6 +469,21 @@
       </div>
     </section>
 
+    <section class="section" id="business-guides" style="padding-top: 0;">
+      <div class="container">
+        <div class="section-head">
+          <h2>Practical guides for running your shop.</h2>
+          <p>Free, field-tested advice on cash, stock, customer credit and pricing for Ghanaian businesses. <a href="/guides" style="color: var(--ink); font-weight: 600;">Browse all business guides</a>.</p>
+        </div>
+
+        <div class="help-grid">
+          <a class="help-card" href="/guides/small-business-management-ghana"><i data-lucide="book-open" aria-hidden="true"></i><strong>Small business management in Ghana</strong><span>The practical system for records, cash, stock, customer credit and reporting.</span></a>
+          <a class="help-card" href="/guides/how-to-track-stock-in-a-small-shop"><i data-lucide="package" aria-hidden="true"></i><strong>How to track stock in a small shop</strong><span>One stock record, careful delivery checks, reorder levels and a counting routine.</span></a>
+          <a class="help-card" href="/guides/how-to-manage-customer-credit"><i data-lucide="hand-coins" aria-hidden="true"></i><strong>How to manage customer credit</strong><span>Set limits, send statements and follow up before a balance goes bad.</span></a>
+        </div>
+      </div>
+    </section>
+
     <section class="section" style="padding-top: 0;">
       <div class="container">
         <div class="final-cta">
@@ -454,7 +523,7 @@
 
         <div class="footer-col">
           <h4>Resources</h4>
-          <a href="/help">Help center</a><a href="/manual">User manual</a><a href="/docs">Documentation</a>
+          <a href="/help">Help center</a><a href="/manual">User manual</a><a href="/guides">Business guides</a>
           <a href="/developers">Developers</a>
           <a href="/changelog">Changelog</a>
           <a href="/status">Status</a>

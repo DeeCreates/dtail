@@ -11,3 +11,6 @@ depend on a third-party image host at runtime.
 
 Pexels licence: free to use, no attribution required. Attribution is kept here
 for provenance and easy replacement.
+
+`logo-512.png` is a rasterised version of `favicon.svg`, used as the brand logo
+in Organization and Article structured data.
