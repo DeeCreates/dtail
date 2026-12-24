@@ -32,7 +32,6 @@
     }
   ],
   "redirects": [
-    { "source": "/features", "destination": "/#product", "permanent": false },
     { "source": "/beta", "destination": "/#product", "permanent": false },
     { "source": "/whats-included", "destination": "/#product", "permanent": false },
     { "source": "/docs", "destination": "/help", "permanent": false },

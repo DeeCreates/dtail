@@ -24,6 +24,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css?v=20261209-1">
   <link rel="stylesheet" href="assets/pages.css?v=20261209-1">
+  <link rel="stylesheet" href="assets/features.css?v=20261224-1">
   <link rel="preload" as="image" href="assets/media/hero-glass.jpg">
   <link rel="preload" as="image" href="assets/media/hero-counter.jpg">
   <link rel="stylesheet" href="assets/neon.css?v=20261209-9">
@@ -32,6 +33,7 @@
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
+    "@id": "https://dtailhq.com/#software",
     "name": "Dtail",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web",
@@ -73,12 +75,20 @@
         "description": "Business management software for shops and growing businesses in Ghana.",
         "slogan": "Your whole business, one clear picture.",
         "email": "sales@dtailhq.com",
+        "telephone": "+233555556964",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "No. 1 Legos Ave, Plot 1144, East Legon",
+          "addressLocality": "Accra",
+          "addressCountry": "GH"
+        },
         "areaServed": "Ghana",
         "parentOrganization": { "@type": "Organization", "name": "Milibed Labs" },
         "contactPoint": {
           "@type": "ContactPoint",
           "contactType": "sales",
           "email": "sales@dtailhq.com",
+          "telephone": "+233555556964",
           "availableLanguage": "English"
         }
       },
@@ -116,13 +126,15 @@
       </a>
 
       <nav class="nav-links" aria-label="Primary">
-        <a class="nav-link" href="#product">Product</a>
-        <a class="nav-link" href="#storefront">Storefront</a>
-        <a class="nav-link" href="#solutions">Solutions</a>
+        <a class="nav-link" href="/features">Product</a>
+        <a class="nav-link" href="/online-storefront-ghana">Storefront</a>
+        <a class="nav-link" href="/solutions">Solutions</a>
         <a class="nav-link" href="#pricing">Pricing</a>
         <a class="nav-link" href="/help">Help</a>
         <a class="nav-link" href="/manual">Manual</a>
         <a class="nav-link" href="/guides">Guides</a>
+        <a class="nav-link" href="/about">About</a>
+        <a class="nav-link" href="/contact">Contact</a>
         <a class="nav-link" href="#faq">FAQ</a>
       </nav>
 
@@ -137,11 +149,11 @@
   </header>
 
   <div class="mobile-menu" id="mobile-menu">
-    <a href="#product">Product</a>
-    <a href="#storefront">Storefront</a>
-    <a href="#solutions">Solutions</a>
+    <a href="/features">Product</a>
+    <a href="/online-storefront-ghana">Storefront</a>
+    <a href="/solutions">Solutions</a>
     <a href="#pricing">Pricing</a>
-    <a href="/help">Help</a><a href="/manual">Manual</a><a href="/guides">Guides</a>
+    <a href="/help">Help</a><a href="/manual">Manual</a><a href="/guides">Guides</a><a href="/about">About</a><a href="/contact">Contact</a>
     <a href="#faq">FAQ</a>
     <a href="https://beta.dtailhq.com/login">Log in</a>
     <a class="btn btn-amber" href="https://beta.dtailhq.com/register">Start free trial</a>
@@ -266,6 +278,38 @@
             <h3>Permissions with a reason</h3>
             <p>Roles, approvals and an audit trail for the actions that move money or stock.</p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screens" style="padding-top: 0;">
+      <div class="container">
+        <div class="section-head">
+          <h2>See the workspace.</h2>
+          <p>Real screens from the Dtail demo workspace, with sample data. <a href="/features" style="color: var(--ink); font-weight: 600;">Explore all features</a>.</p>
+        </div>
+        <div class="shot-grid">
+          <a class="shot-card" href="/pos-system-ghana">
+            <div class="shot-media"><img src="/assets/media/screenshots/pos-800.webp" srcset="/assets/media/screenshots/pos-800.webp 800w, /assets/media/screenshots/pos-1600.webp 1600w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" width="1600" height="1000" alt="Dtail Point of Sale screen with product cards and an active cart." loading="lazy" decoding="async"></div>
+            <span class="shot-label">Point of sale</span>
+            <h3>A counter that keeps up</h3>
+            <p>Ring sales, split payments, open shifts and print receipts.</p>
+            <span class="shot-arrow">Explore POS →</span>
+          </a>
+          <a class="shot-card" href="/inventory-management-ghana">
+            <div class="shot-media"><img src="/assets/media/screenshots/inventory-800.webp" srcset="/assets/media/screenshots/inventory-800.webp 800w, /assets/media/screenshots/inventory-1600.webp 1600w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" width="1600" height="1000" alt="Dtail Record opening stock screen in the inventory workspace." loading="lazy" decoding="async"></div>
+            <span class="shot-label">Inventory</span>
+            <h3>Stock that tells the truth</h3>
+            <p>Locations, transfers, counts, batches and low-stock alerts.</p>
+            <span class="shot-arrow">Explore inventory →</span>
+          </a>
+          <a class="shot-card" href="/business-reports-ghana">
+            <div class="shot-media"><img src="/assets/media/screenshots/reports-800.webp" srcset="/assets/media/screenshots/reports-800.webp 800w, /assets/media/screenshots/reports-1600.webp 1600w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" width="1600" height="1000" alt="Dtail monthly business review showing sample revenue, sales and transaction metrics." loading="lazy" decoding="async"></div>
+            <span class="shot-label">Reports</span>
+            <h3>Numbers you can act on</h3>
+            <p>Dashboard, sales reports and exports for the month.</p>
+            <span class="shot-arrow">Explore reports →</span>
+          </a>
         </div>
       </div>
     </section>
@@ -447,7 +491,7 @@
           </details>
           <details>
             <summary>Can I import my existing products and customers?</summary>
-            <p>Yes. Import products, customers, suppliers, opening stock, invoices and orders from CSV inside the workspace. Guided templates and column mapping are included.</p>
+            <p>Yes. Import products, customers, suppliers, opening stock, invoices and orders from CSV inside the workspace. Each import screen shows the required columns and previews the data before you import.</p>
           </details>
           <details>
             <summary>How many staff can I add?</summary>
@@ -513,23 +557,9 @@
           <p>The operating system for growing businesses. Made in Ghana.</p>
         </div>
 
-        <div class="footer-col">
-          <h4>Product</h4>
-          <a href="#product">Features</a>
-          <a href="#storefront">Storefront</a>
-          <a href="#pricing">Pricing</a>
-          <a href="https://beta.dtailhq.com/login">Log in</a>
-        </div>
+        <div class="footer-col"><h4>Product</h4><a href="/features">Features</a><a href="/online-storefront-ghana">Storefront</a><a href="/solutions">Solutions</a><a href="/integrations">Integrations</a><a href="/pricing">Pricing</a><a href="https://beta.dtailhq.com/login">Log in</a></div>
 
-        <div class="footer-col">
-          <h4>Resources</h4>
-          <a href="/help">Help center</a><a href="/manual">User manual</a><a href="/guides">Business guides</a>
-          <a href="/developers">Developers</a>
-          <a href="/changelog">Changelog</a>
-          <a href="/status">Status</a>
-          <a href="#solutions">Solutions</a>
-          <a href="mailto:sales@dtailhq.com">Contact sales</a>
-        </div>
+        <div class="footer-col"><h4>Resources</h4><a href="/help">Help center</a><a href="/manual">User manual</a><a href="/guides">Business guides</a><a href="/resources">Resources</a><a href="/about">About Dtail</a><a href="/contact">Contact</a><a href="/changelog">Changelog</a><a href="/developers">Developers</a><a href="/status">Status</a></div>
 
         <div class="footer-col">
           <h4>Legal</h4>
@@ -543,7 +573,7 @@
 
       <div class="footer-bottom">
         <span>© <span id="year">2026</span> Milibed Labs. Dtail is a product of Milibed Labs.</span>
-        <span>GHS pricing · Built for Ghana · <a href="mailto:sales@dtailhq.com">sales@dtailhq.com</a></span>
+        <span>GHS pricing · Built for Ghana · <a href="tel:+233555556964">055 555 6964</a> · <a href="mailto:sales@dtailhq.com">sales@dtailhq.com</a></span>
       </div>
     </div>
   </footer>
